@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**gungunk665kk-cpu/gungunk665kk-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Gungun Kumari! 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech CSE (IoT) Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Software Developer
+
+🤖 Interested in AI, Machine Learning & IoT
+
+🌱 Currently Learning C and Python
+
+## 💻 My Skills
+- C Programming
+- Python
+- HTML & CSS
+- Git & GitHub
+
+## 🚀 My Goals
+- Build real-world projects
+- Improve problem-solving skills
+- Learn AI & Machine Learning
+- Prepare for software engineering placements
+
+## 📫 Connect With Me
+- GitHub: https://github.com/gungunk665kk-cpu
+
+---
+⭐ Thanks for visiting my profile!
